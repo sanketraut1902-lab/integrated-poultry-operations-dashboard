@@ -1,4 +1,11 @@
-# Integrated Poultry Operations Dashboard
+<h1 align="center">🐔 Integrated Poultry Operations Dashboard</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/DAX-6A1B9A?style=for-the-badge" alt="DAX">
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge" alt="Power Query">
+  <img src="https://img.shields.io/badge/Business%20Intelligence-2E7D32?style=for-the-badge" alt="Business Intelligence">
+</p>
 
 A Power BI business-intelligence dashboard for analysing poultry operations end to end — from farmers and production batches to feed, sales and contracts.
 
